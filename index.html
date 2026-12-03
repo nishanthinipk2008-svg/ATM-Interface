@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="atm-container">
+        <header>
+            <h1>🏦 SMART ATM</h1>
+            <p>Welcome to Digital Banking</p>
+        </header>
+
+        <section id="login-section" class="panel">
+            <h2>Secure Login</h2>
+            <input type="password" id="pin" placeholder="Enter 4-digit PIN" maxlength="4">
+            <button onclick="login()">Login</button>
+            <p id="login-message"></p>
+        </section>
+
+        <section id="dashboard" class="panel hidden">
+            <h2>Welcome!</h2>
+            <h3>Choose Your Transaction</h3>
+
+            <div class="menu">
+                <button onclick="checkBalance()">Check Balance</button>
+                <button onclick="showTransaction('deposit')">Deposit</button>
+                <button onclick="showTransaction('withdraw')">Withdraw</button>
+                <button onclick="getHistory()">Mini Statement</button>
+                <button onclick="showTransaction('pin')">Change PIN</button>
+                <button class="logout" onclick="logout()">Logout</button>
+            </div>
+
+            <div id="transaction-area"></div>
+            <p id="message"></p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
